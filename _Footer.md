@@ -1,1 +1,1 @@
-The SandwhichWay© Company
+The SandwhichWay Company©
