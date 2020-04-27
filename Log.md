@@ -1,4 +1,4 @@
 Sequence of event for building the project.
  - **200427**
    * Identified responsibilities for the project.
-   * Chris S, made ERD. You can see the files [here]().
+   * Chris S, made ERD. You can see the files [here](https://github.com/gowebUSA/MSSA-Group-Project/tree/master/sandwichway/files).
