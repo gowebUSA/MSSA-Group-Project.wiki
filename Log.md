@@ -1,0 +1,1 @@
+Sequence of event for building the project.
