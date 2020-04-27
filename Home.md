@@ -1,6 +1,8 @@
 Welcome to the MSSA-Group-Project wiki!
 
-Tools we can use:
-- Trello
+Tools we will use:
 - GitHub
-- Slack
+- GMail
+- Google Drive
+
+
