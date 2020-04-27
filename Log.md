@@ -1,1 +1,3 @@
 Sequence of event for building the project.
+ - 200427 
+   * Identified responsibilities for the project.
