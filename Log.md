@@ -6,3 +6,4 @@ Sequence of event for building the project.
 - 200428
    * Decide what template to use
    * Talked about the wiki page.
+   * Burnchart
