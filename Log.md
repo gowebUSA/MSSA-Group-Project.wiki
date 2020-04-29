@@ -9,3 +9,4 @@ Sequence of event for building the project.
    * Burnchart
 - **200429**
    * Olu showed the SQL Scripts.
+   * Dan told us to do 5 minute scrum everyday.
