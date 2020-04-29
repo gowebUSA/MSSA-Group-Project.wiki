@@ -11,3 +11,4 @@ Sequence of event for building the project.
    * Olu showed the SQL Scripts.
    * Dan told us to do 5 minute scrum everyday.
    * We decided to lay out the process for how the order will manifest.
+   * Uploaded Burndown Chart.
