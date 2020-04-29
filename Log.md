@@ -7,3 +7,5 @@ Sequence of event for building the project.
    * Decide what template to use
    * Talked about the wiki page.
    * Burnchart
+- **200429**
+   * Olu showed the SQL Scripts.
